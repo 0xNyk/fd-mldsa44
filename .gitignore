@@ -1,0 +1,8 @@
+/target
+*.o
+*.a
+*.so
+*.dylib
+*.log
+.DS_Store
+tests/test_primitives
